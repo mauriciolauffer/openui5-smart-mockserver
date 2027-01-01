@@ -28,7 +28,7 @@
     "ui5.yaml"
   ],
   "dependencies": {
-    "@faker-js/faker": "^8.3.1"
+    "@faker-js/faker": "^10.6.0"
   },
   "devDependencies": {
     "@openui5/ts-types": "^1.120.1",
